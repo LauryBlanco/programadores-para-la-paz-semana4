@@ -1,0 +1,13 @@
+Reflexión:
+La soberanía tecnológica es clave para que las comunidades e iniciativas ciudadanas 
+logren su autonomía en la era moderna. Al construir herramientas propias con tecnologías 
+abiertas como Node.js, las sociedades reducen la dependencia de grandes corporaciones 
+monopolísticas. El software libre permite adaptar las aplicaciones directamente a las 
+necesidades culturales, sociales y geográficas del territorio local. Además, el uso de 
+código abierto garantiza la transparencia algorítmica, permitiendo auditar cómo se gestionan 
+y protegen los datos comunitarios. Estas plataformas fomentan la participación democrática 
+e informada al crear canales de comunicación horizontales, descentralizados y sin censura arbitraria.
+Aprender a desarrollar servidores y bases de datos empodera a los jóvenes para resolver problemáticas 
+reales de su entorno. Así, la tecnología deja de ser un bien de consumo importado para transformarse 
+en un motor de cambio social y autogestión. De esta manera, el conocimiento se comparte de forma libre, 
+permitiendo que otros proyectos repliquen y mejoren las soluciones creadas.
